@@ -1,3 +1,9 @@
+[![make.fun](https://make.fun/badge/u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6.svg)](https://make.fun/c/u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6)
+[![rank](https://make.fun/badge/u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6/rinoillahi10/makefun-warning-label-humans/rank.svg)](https://make.fun/c/u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6)
+[![reward](https://make.fun/badge/u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6/rinoillahi10/makefun-warning-label-humans/reward.svg)](https://make.fun/c/u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6)
+
+Built for the make.fun bounty: [The Most Honest Warning Label for Humans](https://make.fun/c/u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6)
+
 # The Most Honest Warning Label for Humans
 
 make.fun entry for **"The Most Honest Warning Label for Humans"**
